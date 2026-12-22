@@ -1,6 +1,7 @@
 name = "podmanhuang"
 main = "worker.js"
-compatibility_date = "2026-12-22"
+compatibility_date = "2025-06-01"
 keep_vars = true
-[observability]
+workers_dev = true
+[observability.logs]
 enabled = true
